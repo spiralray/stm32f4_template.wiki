@@ -1,6 +1,21 @@
 # stm32f4_templateとは
 Andy Brown氏によって作成されたSTM32用非公式C++ライブラリ[stm32plus](https://github.com/andysworkshop/stm32plus)を用いた、STM32F4シリーズ用のC++テンプレートプロジェクトです。
 
+### 注意
+stm32plusにはSTMicroelectronics純正のライブラリ[STM32F4 DSP and standard peripherals library](http://www.st.com/content/st_com/ja/products/embedded-software/mcus-embedded-software/stm32-embedded-software/stm32-standard-peripheral-libraries/stsw-stm32065.html)が使用されていますが、このライブラリのサポートは既に切れています。
+
+そのため、Standard Peripherals Libraryサポート終了後に発売されたSTM32F7, STM32H7等及びSTM32L0,STM32L4等の低消費電力版シリーズとのコードの互換性はありません。
+
+新規の開発ではHAL([STM32CubeF4](http://www.st.com/ja/embedded-software/stm32cubef4.html))の使用が推奨されていることを考慮した上で、導入の検討を行ってください。
+
+# 対応ボード
+* [STM32F4DISCOVERY](http://www.st.com/ja/evaluation-tools/stm32f4discovery.html) ※makefileデフォルト
+* [STBee F4mini](https://strawberry-linux.com/catalog/items?code=32405)
+* [32F429IDISCOVERY](http://www.st.com/ja/evaluation-tools/32f429idiscovery.html)
+* [ForteFibre MainBoard V3.0](https://github.com/spiralray/stm32f4_template/blob/master/sch/main_V3.0.pdf)(自作ボード)
+
+その他のSTM32F4ボードに関してもmakefileに設定を加えることで使用可能です。
+
 # 使用方法
 ## Ubuntu
 ### GCCクロスコンパイラのインストール
