@@ -46,7 +46,6 @@ ST-LINK V2でプログラムの書き込みをするためにインストール�
 sudo apt-get update
 sudo apt-get -y install dh-autoreconf
 sudo apt-get -y install libusb-1.0-0-dev
-sudo apt-get -y install git-core
 
 cd /tmp
 git clone "https://github.com/texane/stlink.git"
@@ -55,8 +54,9 @@ cd /tmp/stlink
 ./configure
 make
 sudo make install
-
-#Setup dfu-util
+```
+ついでにdfu-utilのインストールもします
+```bash
 sudo apt-get -y install dfu-util
 ```
 
