@@ -15,7 +15,7 @@ source ~/.bashrc
 
 ### stm32plusのビルド
 ライブラリのビルド手順です。Gistsの[このプロジェクト](https://gist.github.com/spiralray/0dfe899d1230ff1a5522)で管理しています。
-独自HSEのクロックを使用したい場合はシェルスクリプトの内容を適宜書き換えてください。
+独自のHSEクロック周波数で使用したい場合はシェルスクリプトの内容を適宜書き換えてください。
 
 ```bash
 git clone https://gist.github.com/0dfe899d1230ff1a5522.git install_stm32plus
