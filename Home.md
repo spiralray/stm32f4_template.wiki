@@ -71,7 +71,7 @@ SUBSYSTEM=="usb", ATTR{idVendor}=="0483", ATTR{idProduct}=="df11", MODE="0666"
 ```
 書き換え後は再起動か`udevadm control --reload`あたりで設定が反映されるはずです。
 
-# stm32f4_templateのビルド
+# stm32f4_templateのClone
 
 ```
 cd ~/workspace
@@ -90,14 +90,4 @@ home
                ├ lib
                ├ src
                └ makefile
-```
-
-```
-cd ~/workspace/stm32f4_template
-make
-```
-
-# ターゲットへの書き込み
-```
-make flash
 ```
